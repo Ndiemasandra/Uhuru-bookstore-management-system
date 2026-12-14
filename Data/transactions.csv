@@ -1,0 +1,4 @@
+transaction_id,order_id,amount,payment_method,payment_status,transaction_date
+T001,O001,17000,Cash,Paid,2026-12-12 22:11:56
+
+T002,O002,850,Cash,Paid,2026-12-13 16:57:53

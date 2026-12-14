@@ -1,0 +1,41 @@
+book_id,title,author,category,selling_price,cost_price
+B001,Animal Farm,George Orwell,Classics,850,500
+B002,Things Fall Apart,Chinua Achebe,African Literature,1200,750
+B003,Atomic Habits,James Clear,Self Development,1800,1100
+B004,The River Between,Ngugi wa Thiong'o,African Literature,950,600
+B005,The Psychology of Money,Morgan Housel,Finance,1500,900
+B006,Kintu,Jennifer Nansubuga Makumbi,African Literature,1800,1100
+B007,The First Woman,Jennifer Nansubuga Makumbi,African Literature,1900,1200
+B008,Manchester Happened,Jennifer Nansubuga Makumbi,African Literature,1600,950
+B009,Weep Not Child,Ngugi wa Thiong'o,African Literature,1100,650
+B010,A Grain of Wheat,Ngugi wa Thiong'o,African Literature,1300,800
+B011,Petals of Blood,Ngugi wa Thiong'o,African Literature,1500,900
+B012,Wizard of the Crow,Ngugi wa Thiong'o,African Literature,2200,1400
+B013,Half of a Yellow Sun,Chimamanda Ngozi Adichie,African Literature,1800,1100
+B014,Purple Hibiscus,Chimamanda Ngozi Adichie,African Literature,1400,850
+B015,Americanah,Chimamanda Ngozi Adichie,African Literature,1900,1200
+B016,We Should All Be Feminists,Chimamanda Ngozi Adichie,Nonfiction,900,500
+B017,Born a Crime,Trevor Noah,Biography and Memoir,1800,1100
+B018,Dreams in a Time of War,Ngugi wa Thiong'o,Biography and Memoir,1500,900
+B019,Long Walk to Freedom,Nelson Mandela,Biography and Memoir,2500,1600
+B020,Unbowed,Wangari Maathai,Biography and Memoir,1700,1000
+B021,The Thing Around Your Neck,Chimamanda Ngozi Adichie,African Literature,1500,900
+B022,So Long a Letter,Mariama Ba,African Literature,1100,650
+B023,The Joys of Motherhood,Buchi Emecheta,African Literature,1300,800
+B024,Homegoing,Yaa Gyasi,African Literature,1800,1100
+B025,Pride and Prejudice,Jane Austen,Classics,1000,600
+B026,Jane Eyre,Charlotte Bronte,Classics,1200,750
+B027,1984,George Orwell,Classics,1100,650
+B028,The Great Gatsby,F Scott Fitzgerald,Classics,950,550
+B029,Crime and Punishment,Fyodor Dostoevsky,Classics,1800,1100
+B030,The Alchemist,Paulo Coelho,Fiction,1400,850
+B031,The Kite Runner,Khaled Hosseini,Fiction,1600,1000
+B032,A Thousand Splendid Suns,Khaled Hosseini,Fiction,1700,1050
+B033,The Silent Patient,Alex Michaelides,Mystery and Thriller,1800,1100
+B034,Gone Girl,Gillian Flynn,Mystery and Thriller,1700,1000
+B035,The Girl on the Train,Paula Hawkins,Mystery and Thriller,1500,900
+B036,Rich Dad Poor Dad,Robert Kiyosaki,Finance,1600,950
+B037,The Intelligent Investor,Benjamin Graham,Finance,2800,1800
+B038,Deep Work,Cal Newport,Self Development,1900,1200
+B039,The 7 Habits of Highly Effective People,Stephen Covey,Self Development,2000,1250
+B040,Sapiens,Yuval Noah Harari,Nonfiction,2400,1500

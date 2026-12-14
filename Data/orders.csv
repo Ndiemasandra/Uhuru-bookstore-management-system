@@ -1,0 +1,3 @@
+order_id,membership_id,order_date,total_amount,order_status
+O001,M005,2026-12-12 22:11:56,17000,Completed
+O002,M004,2026-12-13 16:57:53,850,Pending
