@@ -64,7 +64,8 @@ This feature is accessible through the employee terminal and utilizes pandas and
 - Transaction history retrieval.
 - Monthly revenue visualization using vertical bar charts.
 - Top five bestselling books visualization using horizontal bar charts.
-- ------Get creative, happy browsing & Uhuru is glad to have you-------------------
+
+------Get creative, happy browsing & Uhuru is glad to have you-------------------
 
 
 
